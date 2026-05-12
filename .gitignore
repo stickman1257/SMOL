@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pth
+experiment/
+data/
+.DS_Store
